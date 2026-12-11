@@ -8,7 +8,7 @@ assignees: ''
 
 **Have you contributed with at least a little donation to support the development of this project?**
 
-- Paypal: https://www.paypal.me/kyberneees
+- GitHub Sponsors: https://github.com/sponsors/BackendStack21
 
 **Is your feature request related to a problem? Please describe.**  
 A clear and concise description of what the problem is. Ex. I'm always frustrated when [...]
